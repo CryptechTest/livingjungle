@@ -454,19 +454,19 @@ minetest.register_decoration({
 minetest.register_node("livingjungle:lianabranch", {
 	description = S("Liana Branch"),
 	drawtype = "plantlike",
-	waving = 1,
+	--waving = 1,
 	tiles = {"livingjungle_liana_branch.png"},
 	inventory_image = "livingjungle_liana_branch.png",
 	wield_image = "livingjungle_liana_branch.png",
 	paramtype = "light",
 	sunlight_propagates = true,
 	climbable = true,
-	walkable = false,
+	--walkable = false,
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 0.5, 6 / 16},
 	},
-	groups = {snappy = 3, flammable = 2, winleafdecay = 3},
+	groups = {snappy = 3, flammable = 2, winleafdecay = 3, attached_node = 4},
 	sounds = default.node_sound_leaves_defaults(),
 
 	after_dig_node = function(pos, node, metadata, digger)
@@ -477,19 +477,19 @@ minetest.register_node("livingjungle:lianabranch", {
 minetest.register_node("livingjungle:lianabranch3", {
 	description = S("Liana Branch"),
 	drawtype = "raillike",
-	waving = 1,
+	--waving = 1,
 	tiles = {"livingjungle_liana_branch3.png"},
 	inventory_image = "livingjungle_liana_branch3.png",
 	wield_image = "livingjungle_liana_branch3.png",
 	paramtype = "light",
 	sunlight_propagates = true,
 	climbable = true,
-	walkable = false,
+	--walkable = false,
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 0.5, 6 / 16},
 	},
-	groups = {snappy = 3, flammable = 2, winleafdecay = 3},
+	groups = {snappy = 3, flammable = 2, winleafdecay = 3, attached_node = 4},
 	sounds = default.node_sound_leaves_defaults(),
 
 	after_dig_node = function(pos, node, metadata, digger)
@@ -500,19 +500,19 @@ minetest.register_node("livingjungle:lianabranch3", {
 minetest.register_node("livingjungle:lianaleaves", {
 	description = S("Liana Leaves"),
 	drawtype = "plantlike",
-	waving = 1,
+	--waving = 1,
 	tiles = {"livingjungle_liana_leaves.png"},
 	inventory_image = "livingjungle_liana_leaves.png",
 	wield_image = "livingjungle_liana_leaves.png",
 	paramtype = "light",
 	sunlight_propagates = true,
 	climbable = true,
-	walkable = false,
+	--walkable = false,
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 0.5, 6 / 16},
 	},
-	groups = {snappy = 3, flammable = 2, winleafdecay = 3},
+	groups = {snappy = 3, flammable = 2, winleafdecay = 3, attached_node = 4},
 	sounds = default.node_sound_leaves_defaults(),
 
 	after_dig_node = function(pos, node, metadata, digger)
@@ -530,7 +530,7 @@ minetest.register_node("livingjungle:liana_stem", {
 		"livingjungle_liana_stem.png",
 		"livingjungle_liana_stem.png"
 	},
-	groups = {tree = 1, choppy = 2, oddly_breakable_by_hand = 1, flammable = 2},
+	groups = {tree = 1, choppy = 2, oddly_breakable_by_hand = 1, flammable = 2, attached_node = 4},
 	sounds = default.node_sound_wood_defaults(),
 	paramtype2 = "facedir",
 	on_place = minetest.rotate_node,
